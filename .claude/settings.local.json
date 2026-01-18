@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(docker-compose up:*)",
+      "Bash(docker-compose ps:*)",
+      "Bash(docker-compose logs:*)",
+      "Bash(tree:*)",
+      "WebSearch",
+      "Bash(docker-compose down:*)",
+      "Bash(docker-compose build:*)"
+    ]
+  }
+}
